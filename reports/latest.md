@@ -1,7 +1,7 @@
 # GT7 Sport Career Report
 
 PSN: **crazy_rooster74**  
-Updated: 2026-12-04T04:29:16.515582+00:00  
+Updated: 2026-12-04T14:58:40.237765+00:00  
 DR: **B** — 29943 points — 99% toward next DR  
 SR: **6**
 
@@ -45,24 +45,24 @@ Overall percentile: 51.3 → 51.1 (-0.2) · DR points -4701 · 78 snapshots
 - Qualifying +2.3 · Finishing Performance -1.4 · Position Conversion -4.9 · Results +3.6
 
 ### Last 90 days
-Overall percentile: 56.7 → 51.1 (-5.6) · DR points +8172 · 317 snapshots
+Overall percentile: 56.7 → 51.1 (-5.6) · DR points +8377 · 316 snapshots
 - Qualifying -14.2 · Finishing Performance -5.6 · Position Conversion +8.3 · Results -6.7
 
 ## Activity trends
 
 ### Last 7 days
 DR: B → B · points +203 · progress +1.0 pp
-- Daily Races: 1 races · 0 wins · 1 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 100.00% · avg grid change -0.00 · avg finish change -0.00
+- Daily Races: 2 races · 0 wins · 1 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 50.00% · avg grid change +0.01 · avg finish change +0.00
 - Championships: 0 races · 0 wins · 0 Top 5 · 0 poles · win rate n/a · Top-5 rate n/a · avg grid change +0.00 · avg finish change +0.00
 
 ### Last 30 days
 DR: A → B · points -4701 · progress +76.0 pp
-- Daily Races: 21 races · 1 wins · 9 Top 5 · 2 poles · win rate 4.76% · Top-5 rate 42.86% · avg grid change +0.07 · avg finish change +0.01
+- Daily Races: 22 races · 1 wins · 9 Top 5 · 2 poles · win rate 4.55% · Top-5 rate 40.91% · avg grid change +0.08 · avg finish change +0.02
 - Championships: 2 races · 0 wins · 2 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 100.00% · avg grid change +0.11 · avg finish change -0.31
 
 ### Last 90 days
-DR: B → B · points +8172 · progress +41.0 pp
-- Daily Races: 141 races · 7 wins · 57 Top 5 · 9 poles · win rate 4.96% · Top-5 rate 40.43% · avg grid change +0.25 · avg finish change +0.20
+DR: B → B · points +8377 · progress +42.0 pp
+- Daily Races: 142 races · 7 wins · 57 Top 5 · 9 poles · win rate 4.93% · Top-5 rate 40.14% · avg grid change +0.25 · avg finish change +0.21
 - Championships: 3 races · 0 wins · 2 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 66.67% · avg grid change +0.42 · avg finish change -0.19
 
 ## Interpretation
