@@ -1,8 +1,8 @@
 # GT7 Sport Career Report
 
 PSN: **crazy_rooster74**  
-Updated: 2026-12-08T18:41:35.401312+00:00  
-DR: **B** — 29264 points — 96% toward next DR  
+Updated: 2026-12-09T05:53:05.662860+00:00  
+DR: **B** — 28906 points — 94% toward next DR  
 SR: **6**
 
 ## Competitive ratings
@@ -23,51 +23,51 @@ SR: **6**
 
 | Category | Races | Wins | Top 5 | Poles | Avg grid | Avg finish | Avg positions gained | Win rate | Top-5 rate | Pole rate |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Daily Races | 601 | 21 | 301 | 26 | 6.32 | 5.71 | 0.61 | 3.49% | 50.08% | 4.33% |
+| Daily Races | 602 | 21 | 301 | 26 | 6.32 | 5.72 | 0.60 | 3.49% | 50.00% | 4.32% |
 | Championships | 23 | 0 | 12 | 1 | 7.87 | 5.26 | 2.61 | 0.00% | 52.17% | 4.35% |
 
 ## Sports Mode counters
 
-Races: **521** · Wins: **21** · Poles: **27** · Fastest laps: **12** · Clean races: **96**
+Races: **522** · Wins: **21** · Poles: **27** · Fastest laps: **12** · Clean races: **96**
 
 ## Qualifying performance
 
-Best rank: **1393** · Median rank: **16309** · Average rank: **23219.19** · Worst rank: **122020** · Rank standard deviation: **22310.4**
+Best rank: **1393** · Median rank: **15901** · Average rank: **23025.59** · Worst rank: **122020** · Rank standard deviation: **22283.67**
 
 ## Performance trend
 
 ### Last 7 days
-Overall percentile: 51.1 → 51.1 (+0.0) · DR points -727 · 14 snapshots
+Overall percentile: 51.1 → 51.1 (+0.0) · DR points -1085 · 14 snapshots
 - Qualifying +0.0 · Finishing Performance +0.0 · Position Conversion +0.0 · Results +0.0
 
 ### Last 30 days
-Overall percentile: 51.3 → 51.1 (-0.2) · DR points -4927 · 75 snapshots
+Overall percentile: 51.3 → 51.1 (-0.2) · DR points -5285 · 74 snapshots
 - Qualifying +2.3 · Finishing Performance -1.4 · Position Conversion -4.9 · Results +3.6
 
 ### Last 90 days
-Overall percentile: 57.4 → 51.1 (-6.3) · DR points +5808 · 305 snapshots
+Overall percentile: 57.4 → 51.1 (-6.3) · DR points +5014 · 303 snapshots
 - Qualifying -14.6 · Finishing Performance -6.7 · Position Conversion +7.6 · Results -7.4
 
 ## Activity trends
 
 ### Last 7 days
-DR: B → B · points -727 · progress -3.0 pp
-- Daily Races: 5 races · 0 wins · 1 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 20.00% · avg grid change +0.04 · avg finish change +0.03
+DR: B → B · points -1085 · progress -5.0 pp
+- Daily Races: 4 races · 0 wins · 0 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 0.00% · avg grid change +0.04 · avg finish change +0.04
 - Championships: 0 races · 0 wins · 0 Top 5 · 0 poles · win rate n/a · Top-5 rate n/a · avg grid change +0.00 · avg finish change +0.00
 
 ### Last 30 days
-DR: A → B · points -4927 · progress +76.0 pp
-- Daily Races: 23 races · 1 wins · 9 Top 5 · 2 poles · win rate 4.35% · Top-5 rate 39.13% · avg grid change +0.09 · avg finish change +0.02
+DR: A → B · points -5285 · progress +74.0 pp
+- Daily Races: 22 races · 1 wins · 9 Top 5 · 2 poles · win rate 4.55% · Top-5 rate 40.91% · avg grid change +0.08 · avg finish change +0.02
 - Championships: 1 races · 0 wins · 1 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 100.00% · avg grid change +0.23 · avg finish change -0.24
 
 ### Last 90 days
-DR: B → B · points +5808 · progress +29.0 pp
-- Daily Races: 135 races · 6 wins · 50 Top 5 · 6 poles · win rate 4.44% · Top-5 rate 37.04% · avg grid change +0.36 · avg finish change +0.29
+DR: B → B · points +5014 · progress +25.0 pp
+- Daily Races: 132 races · 6 wins · 48 Top 5 · 6 poles · win rate 4.55% · Top-5 rate 36.36% · avg grid change +0.37 · avg finish change +0.28
 - Championships: 3 races · 0 wins · 2 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 66.67% · avg grid change +0.42 · avg finish change -0.19
 
 ## Interpretation
 
-- Daily Races: on average gains **0.61 positions per race** from qualifying/grid position to finish.
+- Daily Races: on average gains **0.60 positions per race** from qualifying/grid position to finish.
 - Championships: on average gains **2.61 positions per race** from qualifying/grid position to finish.
 - Cross-DR percentiles remain the underlying longitudinal benchmark because matchmaking difficulty rises with DR.
 - The 0–10 ratings are a nonlinear presentation layer designed for intuitive interpretation.
