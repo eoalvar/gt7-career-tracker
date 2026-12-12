@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-11T23:41:18.969181+00:00",
+  "captured_at": "2026-12-12T14:53:20.893808+00:00",
   "psn_id": "crazy_rooster74",
   "sport_types": [
     {
@@ -42,10 +42,10 @@
   },
   "qualifying_performance": {
     "best_rank": 1393,
-    "average_rank": 23044.4,
+    "average_rank": 23049.48,
     "median_rank": 15901,
     "worst_rank": 122020,
-    "rank_stddev": 22267.96,
+    "rank_stddev": 22264,
     "rank_distribution": {
       "podiums": 0,
       "top10": 0,
