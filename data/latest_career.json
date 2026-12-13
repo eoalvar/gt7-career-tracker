@@ -1,21 +1,21 @@
 {
-  "captured_at": "2026-12-13T05:59:12.299142+00:00",
+  "captured_at": "2026-12-13T21:51:50.978521+00:00",
   "psn_id": "crazy_rooster74",
   "sport_types": [
     {
       "sport_type": 1,
-      "races": 604,
+      "races": 606,
       "wins": 21,
-      "top5": 301,
+      "top5": 302,
       "poles": 26,
-      "laps": 5775,
-      "lead_laps": 281,
-      "average_grid": 6.3344370860927155,
-      "average_finish": 5.733443708609271,
-      "positions_gained_avg": 0.6009933774834444,
-      "win_rate": 0.0347682119205298,
-      "top5_rate": 0.49834437086092714,
-      "pole_rate": 0.04304635761589404
+      "laps": 5786,
+      "lead_laps": 280,
+      "average_grid": 6.348184818481848,
+      "average_finish": 5.740924092409241,
+      "positions_gained_avg": 0.6072607260726075,
+      "win_rate": 0.034653465346534656,
+      "top5_rate": 0.49834983498349833,
+      "pole_rate": 0.0429042904290429
     },
     {
       "sport_type": 2,
@@ -34,7 +34,7 @@
     }
   ],
   "sports_mode": {
-    "race_count": 524,
+    "race_count": 525,
     "win_count": 21,
     "pole_position_count": 27,
     "fastest_lap_count": 12,
