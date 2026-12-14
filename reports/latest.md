@@ -1,7 +1,7 @@
 # GT7 Sport Career Report
 
 PSN: **crazy_rooster74**  
-Updated: 2026-12-13T21:51:50.978521+00:00  
+Updated: 2026-12-14T14:24:07.994969+00:00  
 DR: **B** — 27636 points — 88% toward next DR  
 SR: **6**
 
@@ -32,37 +32,37 @@ Races: **525** · Wins: **21** · Poles: **27** · Fastest laps: **12** · Clean
 
 ## Qualifying performance
 
-Best rank: **1393** · Median rank: **15901** · Average rank: **23040.26** · Worst rank: **122020** · Rank standard deviation: **22271.28**
+Best rank: **1393** · Median rank: **16309** · Average rank: **23515.6** · Worst rank: **122020** · Rank standard deviation: **22659.23**
 
 ## Performance trend
 
 ### Last 7 days
-Overall percentile: 51.1 → 51.1 (+0.0) · DR points -1628 · 12 snapshots
+Overall percentile: 51.1 → 51.1 (+0.0) · DR points -1628 · 11 snapshots
 - Qualifying +0.0 · Finishing Performance +0.0 · Position Conversion +0.0 · Results +0.0
 
 ### Last 30 days
-Overall percentile: 50.3 → 51.1 (+0.8) · DR points -3119 · 68 snapshots
+Overall percentile: 50.3 → 51.1 (+0.8) · DR points -3119 · 67 snapshots
 - Qualifying +0.9 · Finishing Performance +0.9 · Position Conversion -1.6 · Results +3.3
 
 ### Last 90 days
-Overall percentile: 56.4 → 51.1 (-5.3) · DR points +1226 · 288 snapshots
+Overall percentile: 56.4 → 51.1 (-5.3) · DR points +1226 · 286 snapshots
 - Qualifying -13.4 · Finishing Performance -7.1 · Position Conversion +9.4 · Results -4.7
 
 ## Activity trends
 
 ### Last 7 days
 DR: B → B · points -1628 · progress -8.0 pp
-- Daily Races: 3 races · 0 wins · 0 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 0.00% · avg grid change +0.01 · avg finish change +0.02
+- Daily Races: 5 races · 0 wins · 1 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 20.00% · avg grid change +0.02 · avg finish change +0.03
 - Championships: 0 races · 0 wins · 0 Top 5 · 0 poles · win rate n/a · Top-5 rate n/a · avg grid change +0.00 · avg finish change +0.00
 
 ### Last 30 days
 DR: A → B · points -3119 · progress +85.0 pp
-- Daily Races: 12 races · 1 wins · 3 Top 5 · 2 poles · win rate 8.33% · Top-5 rate 25.00% · avg grid change +0.02 · avg finish change +0.04
+- Daily Races: 14 races · 1 wins · 4 Top 5 · 2 poles · win rate 7.14% · Top-5 rate 28.57% · avg grid change +0.03 · avg finish change +0.05
 - Championships: 1 races · 0 wins · 1 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 100.00% · avg grid change +0.23 · avg finish change -0.24
 
 ### Last 90 days
 DR: B → B · points +1226 · progress +6.0 pp
-- Daily Races: 127 races · 6 wins · 47 Top 5 · 6 poles · win rate 4.72% · Top-5 rate 37.01% · avg grid change +0.38 · avg finish change +0.26
+- Daily Races: 125 races · 6 wins · 46 Top 5 · 5 poles · win rate 4.80% · Top-5 rate 36.80% · avg grid change +0.41 · avg finish change +0.26
 - Championships: 3 races · 0 wins · 2 Top 5 · 0 poles · win rate 0.00% · Top-5 rate 66.67% · avg grid change +0.42 · avg finish change -0.19
 
 ## Interpretation
