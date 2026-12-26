@@ -1,7 +1,7 @@
 # GT7 Sport Career Report
 
 PSN: **crazy_rooster74**  
-Updated: 2026-12-26T01:16:58.311542+00:00  
+Updated: 2026-12-26T10:14:09.226878+00:00  
 DR: **B** — 26144 points — 80% toward next DR  
 SR: **6**
 
@@ -32,7 +32,7 @@ Races: **546** · Wins: **21** · Poles: **28** · Fastest laps: **12** · Clean
 
 ## Qualifying performance
 
-Best rank: **1393** · Median rank: **16309** · Average rank: **23995.89** · Worst rank: **122020** · Rank standard deviation: **23288.32**
+Best rank: **1393** · Median rank: **16309** · Average rank: **24033.06** · Worst rank: **122020** · Rank standard deviation: **23328.69**
 
 ## Performance trend
 
