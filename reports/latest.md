@@ -1,7 +1,7 @@
 # GT7 Sport Career Report
 
 PSN: **crazy_rooster74**  
-Updated: 2026-12-27T05:56:17.517990+00:00  
+Updated: 2026-12-27T13:32:05.955675+00:00  
 DR: **B** — 25655 points — 78% toward next DR  
 SR: **6**
 
@@ -45,7 +45,7 @@ Overall percentile: 51.2 → 51.1 (-0.1) · DR points -4085 · 71 snapshots
 - Qualifying -1.1 · Finishing Performance -0.0 · Position Conversion +1.5 · Results -0.3
 
 ### Last 90 days
-Overall percentile: 54.6 → 51.1 (-3.5) · DR points -1501 · 269 snapshots
+Overall percentile: 54.6 → 51.1 (-3.5) · DR points -1501 · 270 snapshots
 - Qualifying -13.1 · Finishing Performance -3.8 · Position Conversion +11.3 · Results -3.3
 
 ## Activity trends
